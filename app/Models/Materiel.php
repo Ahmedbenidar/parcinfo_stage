@@ -10,12 +10,26 @@ class Materiel extends Model
     protected $primaryKey = 'Id';
     public $timestamps = false;
 
-    protected $fillable = [
-        'Nom', 'TypeMaterielId', 'Etat', 'DateAchat', 'Garantie', 'NumeroSerie', 'QteStock', 'SeuilAlerte'
-    ];
+    protected $fillable = ['Nom', 'TypeMaterielId'];
 
-    public function type()
+   
+    public function lignesCommande()
     {
-        return $this->belongsTo(TypeMateriel::class, 'TypeMaterielId');
+        return $this->hasMany(LigneCommande::class, 'MaterielId');
+    }
+    public function ligneCommande() {
+        return $this->belongsTo(LigneCommande::class, 'ligne_commande_id');
+    }
+
+    public function typeMateriel() {
+        return $this->belongsTo(\App\Models\TypeMateriel::class, 'TypeMaterielId');
+    }
+    
+    public function lignesMaintenance() {
+        return $this->hasMany(LigneMaintenance::class, 'MaterielId');
+    }
+    
+    public function affectations() {
+        return $this->hasMany(Affectation::class, 'MaterielsId');
     }
 }

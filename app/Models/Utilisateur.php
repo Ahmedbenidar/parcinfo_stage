@@ -64,6 +64,6 @@ class Utilisateur extends Authenticatable
     // Relation avec les affectations
     public function affectations()
     {
-        return $this->hasMany(Affectation::class, 'UtilisateurId');
+        return $this->hasMany(Affectation::class, 'UtilisateursId');
     }
 }

@@ -10,4 +10,9 @@ class Source extends Model
     protected $primaryKey = 'Id';
     public $timestamps = false;
     protected $fillable = ['Nom', 'Contact'];
+
+    public function commandes()
+    {
+        return $this->hasMany(Commande::class, 'SourcesId');
+    }
 }

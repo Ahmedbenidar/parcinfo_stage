@@ -59,3 +59,15 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## Réalisations du projet
+
+![Image 1](images/Image1.png)
+![Image 2](images/Image2.png)
+![Image 3](images/Image3.png)
+![Image 4](images/Image4.png)
+![Image 5](images/Image5.png)
+![Image 6](images/Image6.png)
+![Image 7](images/Image7.png)
+![Image 8](images/Image8.png)
+![Image 9](images/Image9.png)

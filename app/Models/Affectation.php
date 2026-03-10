@@ -12,16 +12,16 @@ class Affectation extends Model
     public $timestamps = false;
 
     protected $fillable = [
-        'UtilisateurId', 'MaterielId', 'DateAffectation', 'DateRetour'
+        'UtilisateursId', 'MaterielsId', 'DateAffectation', 'Datederetour'
     ];
 
     public function utilisateur()
     {
-        return $this->belongsTo(Utilisateur::class, 'UtilisateurId');
+        return $this->belongsTo(Utilisateur::class, 'UtilisateursId');
     }
 
     public function materiel()
     {
-        return $this->belongsTo(Materiel::class, 'MaterielId');
+        return $this->belongsTo(Materiel::class, 'MaterielsId');
     }
 }
